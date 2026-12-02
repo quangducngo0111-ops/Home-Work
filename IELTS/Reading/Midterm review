@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>English 8 – Grammar Practice | Global Success Unit 1–7</title>
+<style>
+:root{--navy:#173b63;--blue:#2563a6;--pale:#edf5fc;--ink:#1f2937;--muted:#64748b;--line:#dbe3ec;--green:#16834a;--red:#c0392b;--gold:#9a6700}
+*{box-sizing:border-box}body{margin:0;background:#f4f7fb;color:var(--ink);font:16px/1.55 Arial,Helvetica,sans-serif}
+.wrap{max-width:980px;margin:0 auto;padding:24px 16px 60px}
+.hero{background:linear-gradient(135deg,#173b63,#286da8);color:#fff;border-radius:18px;padding:28px 30px;margin-bottom:20px;box-shadow:0 8px 24px #173b6320}
+.hero h1{margin:0 0 5px;font-size:clamp(23px,4vw,32px)}.hero p{margin:4px 0;color:#e8f2fb}
+.meta{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}.meta input{background:#ffffff18;border:1px solid #ffffff65;color:#fff;border-radius:8px;padding:10px 12px;min-width:180px}.meta input::placeholder{color:#e5edf5}
+.intro,.part{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;margin:16px 0;box-shadow:0 3px 12px #1f293708}
+.intro h2,.part h2{margin:0 0 8px;color:var(--navy)}.sub{color:var(--muted);font-size:14px;margin:0 0 15px}
+.rule-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:9px}.rule{background:#f7fafe;border:1px solid #e4edf6;border-radius:9px;padding:10px 12px;font-size:14px}
+.q{padding:13px 0;border-top:1px solid #edf0f4}.q:first-child{border-top:0}.qtitle{font-weight:600;margin-bottom:7px}.qnum{color:var(--blue);margin-right:5px}
+input.answer,select.answer{width:min(100%,470px);padding:9px 11px;border:1px solid #cbd5e1;border-radius:8px;font:inherit;background:#fff}
+.options{display:flex;flex-wrap:wrap;gap:8px 15px}.options label{display:flex;gap:6px;align-items:center;font-weight:400;cursor:pointer}
+textarea.answer{width:100%;min-height:66px;padding:10px;border:1px solid #cbd5e1;border-radius:8px;font:inherit;resize:vertical}
+.wordbank{background:var(--pale);border:1px dashed #9ab9d8;border-radius:9px;padding:10px 13px;margin:10px 0;font-weight:600;color:var(--navy)}
+.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:16px}.btn{border:0;border-radius:9px;padding:10px 16px;font-weight:700;cursor:pointer;font-size:14px}.primary{background:var(--blue);color:#fff}.secondary{background:#e9eff6;color:var(--navy)}.ghost{background:#fff;border:1px solid var(--line);color:var(--ink)}
+.result{display:none;margin-top:15px;border-radius:10px;padding:14px;background:#f2f7fc;border:1px solid #d8e7f5}.result.show{display:block}.score{font-size:18px;font-weight:700;color:var(--navy)}.feedback{margin:7px 0 0;padding-left:20px}.feedback li{margin:5px 0}.correct{color:var(--green);font-weight:700}.wrong{color:var(--red);font-weight:700}.answer-key{margin-top:12px;padding-top:10px;border-top:1px solid #d5e2ef}.answer-key h4{margin:0 0 7px;color:var(--navy)}.answer-key ol{margin:0;padding-left:22px}.answer-key li{margin:4px 0}
+.total{position:sticky;bottom:12px;background:#173b63;color:#fff;padding:13px 17px;border-radius:12px;display:flex;justify-content:space-between;align-items:center;gap:12px;box-shadow:0 6px 20px #102b4930;margin-top:20px}
+.small{font-size:13px;color:var(--muted)}footer{text-align:center;color:var(--muted);font-size:13px;margin-top:22px}
+@media(max-width:600px){.hero{padding:22px 18px}.intro,.part{padding:17px}.total{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero">
+  <h1>ENGLISH 8 – GRAMMAR PRACTICE</h1>
+  <p><b>GLOBAL SUCCESS | UNIT 1–7</b></p>
+  <p>Verb forms · Error identification · Linking words · Mixed grammar · Sentence rewriting</p>
+  <div class="meta">
+    <input id="studentName" placeholder="Họ và tên học sinh">
+    <input id="studentClass" placeholder="Lớp">
+  </div>
+</header>
+
+<section class="intro">
+<h2>Hướng dẫn làm bài</h2>
+<ul>
+<li>Hoàn thành từng phần rồi nhấn <b>CHẤM BÀI &amp; XEM ĐÁP ÁN</b> ngay dưới phần đó.</li>
+<li>Hệ thống sẽ chấm điểm, đánh dấu câu đúng/sai và hiển thị đáp án để em tự chữa.</li>
+<li>Với câu viết lại câu, hệ thống chấp nhận một số cách diễn đạt tương đương được cài sẵn. Nếu câu đúng nhưng khác đáp án mẫu, hãy nhờ giáo viên kiểm tra.</li>
+</ul>
+</section>
+
+<section class="intro">
+<h2>Ghi nhớ: Linking words</h2>
+<div class="rule-grid">
+<div class="rule"><b>Because</b> – bởi vì, chỉ nguyên nhân<br><i>I stayed home because I was sick.</i></div>
+<div class="rule"><b>So</b> – vì vậy, chỉ kết quả<br><i>I was sick, so I stayed home.</i></div>
+<div class="rule"><b>Although</b> – mặc dù, chỉ tương phản<br><i>Although it rained, we went out.</i></div>
+<div class="rule"><b>When</b> – khi, chỉ thời điểm/hành động xen vào<br><i>Call me when you arrive.</i></div>
+<div class="rule"><b>While</b> – trong khi, nhấn mạnh hai hành động đồng thời<br><i>I was reading while she was cooking.</i></div>
+<div class="rule"><b>Before / After</b> – trước khi / sau khi<br><i>Wash your hands before eating.</i></div>
+<div class="rule"><b>Until</b> – cho đến khi<br><i>Wait until I come back.</i></div>
+<div class="rule"><b>As soon as</b> – ngay khi<br><i>I will call as soon as I arrive.</i></div>
+<div class="rule"><b>If</b> – nếu, chỉ điều kiện<br><i>If it rains, we will stay home.</i></div>
+</div>
+<p class="small"><b>Lưu ý:</b> Trong mệnh đề thời gian/điều kiện nói về tương lai, dùng hiện tại đơn sau when, before, after, until, as soon as, if; không dùng will trong mệnh đề đó.</p>
+</section>
+
+<div id="parts"></div>
+<div class="total"><div><b>TỔNG KẾT</b><div class="small" style="color:#dce9f5">Điểm sẽ cập nhật sau khi chấm từng phần.</div></div><div id="totalScore">0 / 0 điểm</div></div>
+<footer>English 8 – Global Success | Grammar Practice Unit 1–7</footer>
+</div>
+<script>
+const sections = [
+{
+id:"p1a",title:"PART 1A. VERB FORMS – CHIA DẠNG ĐÚNG CỦA ĐỘNG TỪ",desc:"Put the verbs in brackets into the correct forms.",type:"text",
+qs:[
+["My brother enjoys __________ (play) computer games in his free time.",["playing"]],
+["We usually __________ (visit) our grandparents at weekends.",["visit"]],
+["Look! The children __________ (plant) trees in the school garden.",["are planting"]],
+["My father prefers __________ (read) books to watching TV.",["reading"]],
+["Last Sunday, we __________ (go) to a traditional festival in our village.",["went"]],
+["While I __________ (do) my homework, my sister was listening to music.",["was doing"]],
+["The students __________ (clean) the beach at the moment.",["are cleaning"]],
+["I don't mind __________ (help) my mother with the housework.",["helping"]],
+["They __________ (not / attend) the meeting yesterday because they were busy.",["didn't attend","did not attend"]],
+["If we __________ (recycle) more rubbish, we will help protect the environment.",["recycle"]],
+["She promises __________ (reduce) the amount of plastic she uses.",["to reduce"]],
+["My family __________ (move) to the countryside three years ago.",["moved"]],
+["At 8 p.m. last night, I __________ (watch) a documentary about wildlife.",["was watching"]],
+["We hope __________ (visit) Cuc Phuong National Park next summer.",["to visit"]],
+["My friends often __________ (go) cycling when they have free time.",["go"]]
+]},
+{
+id:"p1b",title:"PART 1B. CHOOSE THE CORRECT VERB FORM",desc:"Choose the correct answer.",type:"mc",
+qs:[
+["My sister loves __________ at parties.",["to dance","dancing","dance"],[0,1]],
+["They decided __________ the Go Green Club.",["joining","to join","join"],[1]],
+["He was sleeping when his mother __________ home.",["comes","came","was coming"],[1]],
+["While we __________ in the forest, it started to rain.",["walked","were walking","walk"],[1]],
+["If people use fewer plastic bags, the environment __________.",["improves","will improve","improved"],[1]],
+["I enjoy __________ photos of beautiful landscapes.",["to take","taking","take"],[1]],
+["My parents usually __________ the news in the evening.",["watch","are watching","watched"],[0]],
+["Listen! Someone __________ in the next room.",["sings","sang","is singing"],[2]],
+["We should __________ endangered animals.",["protecting","protect","to protect"],[1]],
+["She wants __________ a member of the school club.",["become","becoming","to become"],[2]]
+]},
+{
+id:"p2",title:"PART 2. ERROR IDENTIFICATION – TÌM VÀ SỬA LỖI SAI",desc:"Each sentence contains ONE mistake. Type the corrected word or phrase (not the whole sentence).",type:"text",
+qs:[
+["My brother enjoys <u>to play</u> badminton after school.",["playing"]],
+["While I was cooking dinner, my father <u>was watch</u> TV.",["was watching"]],
+["She <u>usually is going</u> to school by bicycle.",["usually goes"]],
+["If we <u>will plant</u> more trees, the air will become cleaner.",["plant"]],
+["They <u>was</u> collecting rubbish when it started to rain.",["were"]],
+["My sister suggested <u>to visit</u> the countryside at the weekend.",["visiting"]],
+["We should <u>to turn</u> off the lights before leaving the room.",["turn"]],
+["I was doing my homework when my friends <u>were arriving</u>.",["arrived"]],
+["He doesn't mind <u>to help</u> his parents with housework.",["helping"]],
+["Before we <u>will leave</u> the house, we will check all the windows.",["leave"]],
+["The students <u>are clean</u> the classroom at the moment.",["are cleaning"]],
+["<u>Although</u> it was raining, <u>but</u> we still went to school.",["remove but","although it was raining, we still went to school"]]
+]},
+{
+id:"p3a",title:"PART 3A. LINKING WORDS – CHỌN TỪ NỐI",desc:"Choose the best answer.",type:"mc",
+qs:[
+["I stayed at home __________ I was feeling sick.",["although","because","so","while"],[1]],
+["__________ my mother was cooking, I was doing my homework.",["Because","Although","While","Until"],[2]],
+["We should turn off the lights __________ we leave the room.",["before","because","so","although"],[0]],
+["It was raining heavily, __________ we decided to stay at home.",["because","although","so","when"],[2]],
+["__________ he was tired, he continued working.",["Because","Although","So","While"],[1]],
+["I will call you __________ I get home.",["as soon as","although","because","while"],[0]],
+["Please wait here __________ the teacher comes back.",["because","so","until","although"],[2]],
+["My father was reading a newspaper __________ my mother was watching TV.",["because","while","so","before"],[1]],
+["We couldn't go swimming __________ the weather was bad.",["because","although","so","until"],[0]],
+["__________ you finish your homework, you can play video games.",["Before","After","Because","While"],[1]]
+]},
+{
+id:"p3b",title:"PART 3B. LINKING WORDS – ĐIỀN TỪ",desc:"Use each word ONCE.",type:"text",
+bank:"because · although · so · when · while · before · after · until · as soon as · if",
+qs:[
+["I couldn't go to school __________ I had a fever.",["because"]],
+["__________ my father was driving, my mother was talking to him.",["while"]],
+["We should reuse plastic bags __________ we throw them away.",["before"]],
+["The weather was very cold, __________ we stayed indoors.",["so"]],
+["__________ she is young, she is very responsible.",["although"]],
+["I will tell you the news __________ I see him.",["as soon as"]],
+["You must finish your homework __________ you go out.",["before"]],
+["We waited for the bus __________ it arrived.",["until"]],
+["__________ I was walking to school, I met my old friend.",["when","while"]],
+["__________ we work together, we can make our school cleaner.",["if"]]
+]},
+{
+id:"p4a",title:"PART 4A. MIXED GRAMMAR – CHỌN ĐÁP ÁN",desc:"Choose the best answer.",type:"mc",
+qs:[
+["My friends enjoy __________ traditional games during festivals.",["play","playing","to playing","played"],[1]],
+["I was studying English __________ my brother was playing football.",["because","while","so","until"],[1]],
+["If we __________ more trees, we will have cleaner air.",["plant","planted","will plant","planting"],[0]],
+["She __________ her grandparents last weekend.",["visits","is visiting","visited","was visiting"],[2]],
+["We should avoid __________ too much plastic.",["use","using","to use","used"],[1]],
+["__________ I arrived at school, the lesson had already started.",["When","Because","Although","While"],[0]],
+["My father prefers __________ in the countryside because it is peaceful.",["live","living","lived","lives"],[1]],
+["We will go on a picnic if it __________ sunny tomorrow.",["will be","was","is","being"],[2]],
+["The children were playing outside when it __________ to rain.",["starts","started","was starting","start"],[1]],
+["Although he was very busy, he __________ time to help his friends.",["finds","finding","found","find"],[2]]
+]},
+{
+id:"p4b",title:"PART 4B. MIXED GRAMMAR – WORD FORMS",desc:"Complete the sentences using the correct form of the words in brackets.",type:"text",
+qs:[
+["My sister is interested in __________ traditional festivals. (LEARN ABOUT)",["learning about"]],
+["We should stop __________ rubbish into the river. (THROW)",["throwing"]],
+["While they __________ the forest, they saw a lot of wild animals. (EXPLORE)",["were exploring"]],
+["If everyone __________ plastic bags, we will reduce pollution. (REDUCE)",["reduces"]],
+["My parents __________ to the countryside last summer. (TRAVEL)",["travelled","traveled"]],
+["I promise __________ the environment by using fewer plastic bags. (PROTECT)",["to protect"]],
+["The students __________ trees in the schoolyard now. (PLANT)",["are planting"]],
+["He usually __________ his grandparents at weekends. (VISIT)",["visits"]],
+["When the teacher __________ the classroom, the students were talking. (ENTER)",["entered"]],
+["Before __________ to bed, I always brush my teeth. (GO)",["going"]]
+]},
+{
+id:"p5",title:"PART 5. SENTENCE REWRITING – VIẾT LẠI CÂU",desc:"Write a complete sentence. Capital letters and final punctuation are not required for marking.",type:"text",
+qs:[
+["I was tired, so I went to bed early. (because)",["i went to bed early because i was tired","because i was tired, i went to bed early"]],
+["It rained heavily, but we went to school. (although)",["although it rained heavily, we went to school","although it was raining heavily, we went to school"]],
+["I will finish my homework. Then I will play computer games. (after)",["i will play computer games after i finish my homework","after i finish my homework, i will play computer games"]],
+["My mother was cooking. I was doing my homework at the same time. (while)",["while my mother was cooking, i was doing my homework","i was doing my homework while my mother was cooking"]],
+["He likes playing football in his free time. (enjoys)",["he enjoys playing football in his free time"]],
+["We should protect endangered animals. (it's important to)",["it's important to protect endangered animals","it is important to protect endangered animals"]]
+]}
+];
+
+const norm=s=>String(s).toLowerCase().trim().replace(/[’‘]/g,"'").replace(/[.,!?;:]/g,"").replace(/\s+/g," ");
+let sectionScores={};
+function render(){
+ const root=document.getElementById("parts");
+ sections.forEach((sec,si)=>{
+  const box=document.createElement("section");box.className="part";box.id=sec.id;
+  box.innerHTML=`<h2>${sec.title}</h2><p class="sub">${sec.desc}</p>${sec.bank?`<div class="wordbank">Word bank: ${sec.bank}</div>`:""}<div class="questions"></div><div class="actions"><button class="btn primary" onclick="grade('${sec.id}')">CHẤM BÀI &amp; XEM ĐÁP ÁN</button><button class="btn secondary" onclick="resetSection('${sec.id}')">Làm lại phần này</button></div><div class="result" aria-live="polite"></div>`;
+  const qs=box.querySelector(".questions");
+  sec.qs.forEach((q,i)=>{
+   const item=document.createElement("div");item.className="q";
+   let control="";
+   if(sec.type==="mc"){
+    control=`<div class="options">${q[1].map((opt,j)=>`<label><input type="radio" name="${sec.id}_${i}" value="${j}"> ${String.fromCharCode(65+j)}. ${opt}</label>`).join("")}</div>`;
+   }else if(sec.id==="p5"){
+    control=`<textarea class="answer" id="${sec.id}_${i}" placeholder="Write your complete sentence here..."></textarea>`;
+   }else{
+    control=`<input class="answer" id="${sec.id}_${i}" type="text" autocomplete="off" placeholder="Your answer...">`;
+   }
+   item.innerHTML=`<div class="qtitle"><span class="qnum">${i+1}.</span>${q[0]}</div>${control}`;
+   qs.appendChild(item);
+  });
+  root.appendChild(box);
+ });
+}
+function grade(id){
+ const sec=sections.find(s=>s.id===id),box=document.getElementById(id),result=box.querySelector(".result");
+ let score=0,feedback=[],key=[];
+ sec.qs.forEach((q,i)=>{
+  let ok=false,user="";
+  if(sec.type==="mc"){
+   const selected=box.querySelector(`input[name="${id}_${i}"]:checked`);
+   user=selected?Number(selected.value):null;
+   ok=user!==null && q[2].includes(user);
+   const correct=q[2].map(v=>String.fromCharCode(65+v)+". "+q[1][v]).join(" / ");
+   key.push(correct);
+   feedback.push(`<li>${ok?'<span class="correct">Đúng</span>':'<span class="wrong">Chưa đúng</span>'} – Câu ${i+1}: ${selected?'Em chọn '+String.fromCharCode(65+user)+'. '+q[1][user]:'Chưa trả lời'}. <b>Đáp án: ${correct}</b></li>`);
+  }else{
+   const el=box.querySelector(`#${id}_${i}`);
+   user=el?el.value:"";
+   ok=q[1].some(a=>norm(user)===norm(a));
+   key.push(q[1][0]);
+   feedback.push(`<li>${ok?'<span class="correct">Đúng</span>':'<span class="wrong">Chưa đúng / cần kiểm tra</span>'} – Câu ${i+1}: ${user.trim()?escapeHtml(user):'Chưa trả lời'}. <b>Đáp án gợi ý: ${escapeHtml(q[1].join(" / "))}</b></li>`);
+  }
+  if(ok)score++;
+ });
+ sectionScores[id]={score,total:sec.qs.length};
+ result.classList.add("show");
+ result.innerHTML=`<div class="score">Kết quả: ${score}/${sec.qs.length} câu đúng (${Math.round(score/sec.qs.length*10*10)/10}/10 điểm)</div><div class="small">Đáp án từng câu đã hiển thị bên dưới. Với câu viết lại, đáp án có thể có cách diễn đạt tương đương khác.</div><ul class="feedback">${feedback.join("")}</ul>`;
+ updateTotal();
+}
+function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+function resetSection(id){
+ const box=document.getElementById(id);
+ box.querySelectorAll("input[type=text],textarea").forEach(x=>x.value="");
+ box.querySelectorAll("input[type=radio]").forEach(x=>x.checked=false);
+ const r=box.querySelector(".result");r.classList.remove("show");r.innerHTML="";
+ delete sectionScores[id];updateTotal();
+}
+function updateTotal(){
+ const vals=Object.values(sectionScores),got=vals.reduce((a,b)=>a+b.score,0),max=vals.reduce((a,b)=>a+b.total,0);
+ document.getElementById("totalScore").textContent=`${got} / ${max} câu đúng${max?` · ${Math.round(got/max*100)}%`:""}`;
+}
+render();
+</script>
+</body>
+</html>
